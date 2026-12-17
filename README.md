@@ -24,7 +24,7 @@ The repository follows the open [Agent Skills](https://agentskills.io/specificat
 After this repository is published, install an individual skill with:
 
 ```bash
-npx skills add <github-owner>/persian-writing-toolkit \
+npx skills add https://github.com/CymbolTech/persian-writing-toolkit-skill \
   --skill persian-editorial-review \
   --agent codex
 ```
@@ -34,7 +34,7 @@ Replace `codex` with another supported agent, or omit `--agent` to use the insta
 For local testing before publication:
 
 ```bash
-npx skills add ./persian-writing-toolkit \
+npx skills add ./persian-writing-toolkit-skill \
   --skill persian-editorial-review \
   --agent codex
 ```
